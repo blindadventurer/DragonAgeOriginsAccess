@@ -1,5 +1,9 @@
 # DAO Access
 
+**Этот проект переехал и здесь больше не обновляется.** Новая версия мода, общая для Dragon Age: Origins и Dragon Age II: https://github.com/blindadventurer/DragonAgeAccess
+
+**This project has moved and is no longer updated here.** The current mod, for both Dragon Age: Origins and Dragon Age II: https://github.com/blindadventurer/DragonAgeAccess
+
 Мод, который делает Dragon Age: Origins доступной для незрячих игроков: игра говорит через экранный диктор.
 
 English below.
